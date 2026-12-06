@@ -1,30 +1,6 @@
 {
   "projects": [
     {
-      "id": "fog",
-      "section": "beats",
-      "title": "Fog",
-      "note": "Hazy, slow ideas.",
-      "tracks": [
-        {
-          "title": "intro sketch",
-          "file": "audio/demo-01.wav",
-          "version": "v3",
-          "date": "2026-12-01",
-          "bpm": 120,
-          "key": "Fm"
-        },
-        {
-          "title": "guitar flip",
-          "file": "audio/demo-02.wav",
-          "version": "v1",
-          "date": "2026-11-24",
-          "bpm": 120,
-          "key": "Am"
-        }
-      ]
-    },
-    {
       "id": "drum-loops",
       "section": "loops",
       "title": "Drum loops",
