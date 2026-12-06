@@ -1,18 +1,3 @@
 {
-  "projects": [
-    {
-      "id": "drum-loops",
-      "section": "loops",
-      "title": "Drum loops",
-      "tracks": [
-        {
-          "title": "drums only",
-          "file": "audio/demo-03.wav",
-          "version": "v2",
-          "date": "2026-11-11",
-          "bpm": 120
-        }
-      ]
-    }
-  ]
+  "projects": []
 }
