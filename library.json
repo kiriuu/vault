@@ -1,7 +1,7 @@
 {
   "projects": [
     {
-      "id": "mxcfe9nnom6d",
+      "id": "mxcgghxaw6hp",
       "section": "beats",
       "title": "sonic 115 +30c , kiriu",
       "note": "",
@@ -10,9 +10,9 @@
           "title": "sonic 115 +30c , kiriu",
           "date": "2026-12-06",
           "version": "",
-          "bpm": "115",
+          "bpm": "",
           "key": "",
-          "file": "audio/mxcfdm0j-sonic_115_30c_kiriu.flac"
+          "file": "audio/mxcgflc8-sonic_115_30c_kiriu.flac"
         }
       ]
     },
