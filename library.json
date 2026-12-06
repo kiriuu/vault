@@ -1,14 +1,18 @@
 {
   "projects": [
     {
-      "id": "mxccapf4d439",
+      "id": "mxccp90qn8lk",
       "section": "beats",
-      "title": "sonic 115 +30c , kiriu",
+      "title": "sonic 115 @kiriu",
+      "note": "",
       "tracks": [
         {
-          "title": "sonic 115 +30c , kiriu",
+          "title": "sonic 115 @kiriu",
           "date": "2026-12-06",
-          "file": "audio/mxccaby9-sonic_115_30c_kiriu.flac"
+          "version": "",
+          "bpm": "",
+          "key": "",
+          "file": "audio/mxccp21d-sonic_115_kiriu.mp3"
         }
       ]
     }
