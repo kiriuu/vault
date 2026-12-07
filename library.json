@@ -14,6 +14,14 @@
           "bpm": "128",
           "key": "+50c",
           "file": "audio/mxda8x04-birdshop_128_50c_overtune_kiriu.flac"
+        },
+        {
+          "title": "blur 149 +50c @ronpa @kiriu",
+          "date": "2026-12-07",
+          "version": "",
+          "bpm": "",
+          "key": "",
+          "file": "audio/mxdacn7k-blur_149_50c_ronpa_kiriu.flac"
         }
       ]
     },
