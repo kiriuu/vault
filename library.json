@@ -9,10 +9,10 @@
       "tracks": [
         {
           "title": "strawberry",
-          "date": "2026-12-07",
+          "date": "",
           "version": "",
-          "bpm": "",
-          "key": "",
+          "bpm": "117",
+          "key": "+30c",
           "file": "audio/mxd8se21-strawberry.wav"
         }
       ]
