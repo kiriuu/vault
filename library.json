@@ -10,9 +10,9 @@
         {
           "title": "sonic",
           "date": "",
-          "version": "+30c",
+          "version": "",
           "bpm": "115",
-          "key": "",
+          "key": "+30c",
           "file": "audio/mxd7skqc-sonic_115_30c_kiriu.flac"
         }
       ]
