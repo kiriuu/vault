@@ -1,6 +1,23 @@
 {
   "projects": [
     {
+      "id": "mxd9vfh43kwq",
+      "section": "beats",
+      "title": "eyes 129 +50c , kiriu",
+      "note": "",
+      "cover": "",
+      "tracks": [
+        {
+          "title": "eyes 129 +50c , kiriu",
+          "date": "2026-12-07",
+          "version": "",
+          "bpm": "",
+          "key": "",
+          "file": "audio/mxd9uvmh-eyes_129_50c_kiriu.flac"
+        }
+      ]
+    },
+    {
       "id": "mxd8t11jmoes",
       "section": "beats",
       "title": "september 2026",
