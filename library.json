@@ -1,6 +1,23 @@
 {
   "projects": [
     {
+      "id": "mxdm3gkad9an",
+      "section": "loops",
+      "title": "ring 125 +50c , kiriu",
+      "note": "",
+      "cover": "",
+      "tracks": [
+        {
+          "title": "ring 125 +50c , kiriu",
+          "date": "2026-12-07",
+          "version": "",
+          "bpm": "",
+          "key": "",
+          "file": "audio/mxdm3785-ring_125_50c_kiriu.flac"
+        }
+      ]
+    },
+    {
       "id": "mxdlnkdfpo2h",
       "section": "loops",
       "title": "november 2026",
