@@ -5,6 +5,7 @@
       "section": "beats",
       "title": "Fog",
       "note": "Hazy, slow ideas.",
+      "cover": "",
       "tracks": [
         {
           "title": "intro sketch",
@@ -29,6 +30,7 @@
       "section": "loops",
       "title": "Drum loops",
       "note": "",
+      "cover": "covers/mxcjmouy-beli_pfp.jpg",
       "tracks": [
         {
           "title": "drums only",
@@ -36,14 +38,6 @@
           "version": "v2",
           "date": "2026-11-11",
           "bpm": 120
-        },
-        {
-          "title": "sonic 115 +30c , kiriu",
-          "date": "2026-12-07",
-          "version": "",
-          "bpm": "",
-          "key": "",
-          "file": "audio/mxcivzju-sonic_115_30c_kiriu.flac"
         }
       ]
     }
