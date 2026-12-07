@@ -1,6 +1,23 @@
 {
   "projects": [
     {
+      "id": "mxdc1zlmx8ya",
+      "section": "loops",
+      "title": "simulation 134 +50c , kiriu",
+      "note": "",
+      "cover": "",
+      "tracks": [
+        {
+          "title": "simulation 134 +50c , kiriu",
+          "date": "2026-12-07",
+          "version": "",
+          "bpm": "",
+          "key": "",
+          "file": "audio/mxdc1gfq-simulation_134_50c_kiriu.wav"
+        }
+      ]
+    },
+    {
       "id": "mxdbtz5b942y",
       "section": "loops",
       "title": "september 2026",
