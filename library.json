@@ -1,6 +1,23 @@
 {
   "projects": [
     {
+      "id": "mxd8t11jmoes",
+      "section": "beats",
+      "title": "strawberry",
+      "note": "",
+      "cover": "",
+      "tracks": [
+        {
+          "title": "strawberry",
+          "date": "2026-12-07",
+          "version": "",
+          "bpm": "",
+          "key": "",
+          "file": "audio/mxd8se21-strawberry.wav"
+        }
+      ]
+    },
+    {
       "id": "mxd7t6hlngbl",
       "section": "beats",
       "title": "august 2026",
