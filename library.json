@@ -1,6 +1,23 @@
 {
   "projects": [
     {
+      "id": "mxda9dx73r7f",
+      "section": "beats",
+      "title": "birdshop 128 +50c @overtune @kiriu",
+      "note": "",
+      "cover": "",
+      "tracks": [
+        {
+          "title": "birdshop 128 +50c @overtune @kiriu",
+          "date": "2026-12-07",
+          "version": "",
+          "bpm": "",
+          "key": "",
+          "file": "audio/mxda8x04-birdshop_128_50c_overtune_kiriu.flac"
+        }
+      ]
+    },
+    {
       "id": "mxd9vfh43kwq",
       "section": "beats",
       "title": "october 2026",
