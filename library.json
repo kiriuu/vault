@@ -8,10 +8,10 @@
       "cover": "covers/mxd8l22c-aww.jpg",
       "tracks": [
         {
-          "title": "sonic 115 +30c , kiriu",
-          "date": "2026-12-07",
-          "version": "",
-          "bpm": "",
+          "title": "sonic",
+          "date": "",
+          "version": "+30c",
+          "bpm": "115",
           "key": "",
           "file": "audio/mxd7skqc-sonic_115_30c_kiriu.flac"
         }
