@@ -8,11 +8,11 @@
       "cover": "covers/mxdc3mvp-2late.jpg",
       "tracks": [
         {
-          "title": "simulation 134 +50c , kiriu",
-          "date": "2026-12-07",
+          "title": "simulation",
+          "date": "",
           "version": "",
-          "bpm": "",
-          "key": "",
+          "bpm": "134",
+          "key": "+50c",
           "file": "audio/mxdc1gfq-simulation_134_50c_kiriu.wav"
         }
       ]
