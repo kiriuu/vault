@@ -1,22 +1,6 @@
 {
   "projects": [
     {
-      "id": "mxcgghxaw6hp",
-      "section": "beats",
-      "title": "sonic 115 +30c , kiriu",
-      "note": "",
-      "tracks": [
-        {
-          "title": "sonic 115 +30c , kiriu",
-          "date": "2026-12-06",
-          "version": "",
-          "bpm": "",
-          "key": "",
-          "file": "audio/mxcgflc8-sonic_115_30c_kiriu.flac"
-        }
-      ]
-    },
-    {
       "id": "fog",
       "section": "beats",
       "title": "Fog",
@@ -52,6 +36,14 @@
           "version": "v2",
           "date": "2026-11-11",
           "bpm": 120
+        },
+        {
+          "title": "sonic 115 +30c , kiriu",
+          "date": "2026-12-07",
+          "version": "",
+          "bpm": "",
+          "key": "",
+          "file": "audio/mxcivzju-sonic_115_30c_kiriu.flac"
         }
       ]
     }
