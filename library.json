@@ -8,11 +8,11 @@
       "cover": "covers/mxdbvp63-rabbit_cute.jpg",
       "tracks": [
         {
-          "title": "rabbit 123  20c , kiriu",
+          "title": "rabbit",
           "date": "2026-12-07",
           "version": "",
-          "bpm": "",
-          "key": "",
+          "bpm": "123",
+          "key": "-20c",
           "file": "audio/mxdbtgdl-rabbit_123_-20c_kiriu.wav"
         }
       ]
