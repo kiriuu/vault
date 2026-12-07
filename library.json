@@ -32,11 +32,11 @@
           "file": "audio/mxdls73a-pink_120_50c_kiriu.flac"
         },
         {
-          "title": "jump! 120 +50c , kiriu",
-          "date": "2026-12-07",
+          "title": "jump!",
+          "date": "",
           "version": "",
-          "bpm": "",
-          "key": "",
+          "bpm": "120",
+          "key": "+50c",
           "file": "audio/mxdltiiw-jump_120_50c_kiriu.flac"
         },
         {
