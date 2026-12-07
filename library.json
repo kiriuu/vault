@@ -1,6 +1,23 @@
 {
   "projects": [
     {
+      "id": "mxdbtz5b942y",
+      "section": "loops",
+      "title": "rabbit 123  20c , kiriu",
+      "note": "",
+      "cover": "",
+      "tracks": [
+        {
+          "title": "rabbit 123  20c , kiriu",
+          "date": "2026-12-07",
+          "version": "",
+          "bpm": "",
+          "key": "",
+          "file": "audio/mxdbtgdl-rabbit_123_-20c_kiriu.wav"
+        }
+      ]
+    },
+    {
       "id": "mxdbcpdd0qbf",
       "section": "beats",
       "title": "december 2026",
