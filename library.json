@@ -16,11 +16,11 @@
           "file": "audio/mxdc1gfq-simulation_134_50c_kiriu.wav"
         },
         {
-          "title": "eyes 117 +30c , kiriu",
-          "date": "2026-12-07",
+          "title": "eyes",
+          "date": "",
           "version": "",
-          "bpm": "",
-          "key": "",
+          "bpm": "117",
+          "key": "+30c",
           "file": "audio/mxdc5vr6-eyes_117_30c_kiriu.wav"
         }
       ]
